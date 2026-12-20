@@ -1,0 +1,6 @@
+# Local runtime user whitelist
+whitelist.txt
+
+# Compiled binaries (built automatically via install.bat / build.ps1 using Windows built-in .NET compiler)
+*.exe
+*.pdb

@@ -1,0 +1,5 @@
+# 任务栏一键清理白名单示例（每行一个进程名，不含 .exe）
+# 首次运行程序或点击界面上的「保留」按钮时，会自动生成并维护 whitelist.txt
+Weixin
+chrome
+Antigravity
